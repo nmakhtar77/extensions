@@ -3403,27 +3403,6 @@
         ]
       },
       {
-        "name": "Orca Manga",
-        "packageName": "eu.kanade.tachiyomi.extension.ar.orcamanga",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-0/tachiyomi-ar.orcamanga-v1.6.20.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/orcamanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-0/tachiyomi-ar.orcamanga-v1.6.20.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106020",
-        "versionName": "1.6.20",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "5634203247016722993",
-            "name": "Orca Manga",
-            "language": "ar",
-            "homeUrl": "https://infinity896.blogspot.com"
-          }
-        ]
-      },
-      {
         "name": "REUO MANGA",
         "packageName": "eu.kanade.tachiyomi.extension.ar.reuomanga",
         "resources": {
@@ -5734,27 +5713,6 @@
         ]
       },
       {
-        "name": "ManhwaNex",
-        "packageName": "eu.kanade.tachiyomi.extension.en.manhwanex",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/bac637a/tachiyomi-en.manhwanex-v1.6.60.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/manhwanex/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/bac637a/tachiyomi-en.manhwanex-v1.6.60.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106060",
-        "versionName": "1.6.60",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "3663840686576348637",
-            "name": "ManhwaNex",
-            "language": "en",
-            "homeUrl": "https://manhwanex.com"
-          }
-        ]
-      },
-      {
         "name": "Megatokyo",
         "packageName": "eu.kanade.tachiyomi.extension.en.megatokyo",
         "resources": {
@@ -5800,20 +5758,20 @@
         "name": "Mist Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.mistscans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-1/tachiyomi-en.mistscans-v1.6.28.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f394a9a/tachiyomi-en.mistscans-v1.6.29.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mistscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-1/tachiyomi-en.mistscans-v1.6.28.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f394a9a/tachiyomi-en.mistscans-v1.6.29.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106028",
-        "versionName": "1.6.28",
+        "versionCode": "106029",
+        "versionName": "1.6.29",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "5732165121603348598",
             "name": "Mist Scans",
             "language": "en",
-            "homeUrl": "https://mistscans.org"
+            "homeUrl": "https://mistscans.to"
           }
         ]
       },
@@ -6955,20 +6913,20 @@
         "name": "Siren Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.sirenscans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-1/tachiyomi-en.sirenscans-v1.6.28.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/9f70fab/tachiyomi-en.sirenscans-v1.6.29.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/sirenscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-1/tachiyomi-en.sirenscans-v1.6.28.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/9f70fab/tachiyomi-en.sirenscans-v1.6.29.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106028",
-        "versionName": "1.6.28",
+        "versionCode": "106029",
+        "versionName": "1.6.29",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "5804710058654490234",
             "name": "Siren Scans",
             "language": "en",
-            "homeUrl": "https://sirenscans.com"
+            "homeUrl": "https://sirenscans.net"
           }
         ]
       },
@@ -7668,27 +7626,6 @@
             "name": "YakshaComics",
             "language": "en",
             "homeUrl": "https://yakshacomics.com"
-          }
-        ]
-      },
-      {
-        "name": "Zinmanga.net",
-        "packageName": "eu.kanade.tachiyomi.extension.en.zinmanganet",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/bac637a/tachiyomi-en.zinmanganet-v1.6.63.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/zinmanganet/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/bac637a/tachiyomi-en.zinmanganet-v1.6.63.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106063",
-        "versionName": "1.6.63",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "1987105317893699901",
-            "name": "Zinmanga.net",
-            "language": "en",
-            "homeUrl": "https://www.zinmanga.net"
           }
         ]
       },
@@ -9082,13 +9019,13 @@
         "name": "Ainz Scans ID",
         "packageName": "eu.kanade.tachiyomi.extension.id.ainzscansid",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-2/tachiyomi-id.ainzscansid-v1.6.5.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/8d597e1/tachiyomi-id.ainzscansid-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/ainzscansid/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-2/tachiyomi-id.ainzscansid-v1.6.5.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/8d597e1/tachiyomi-id.ainzscansid-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -9124,13 +9061,13 @@
         "name": "BacaKomik",
         "packageName": "eu.kanade.tachiyomi.extension.id.bacakomik",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-2/tachiyomi-id.bacakomik-v1.6.4.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/8d597e1/tachiyomi-id.bacakomik-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/bacakomik/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-2/tachiyomi-id.bacakomik-v1.6.4.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/8d597e1/tachiyomi-id.bacakomik-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -9457,27 +9394,6 @@
         ]
       },
       {
-        "name": "IsekaiKomik",
-        "packageName": "eu.kanade.tachiyomi.extension.id.manhwalistorg",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-2/tachiyomi-id.manhwalistorg-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/manhwalistorg/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-2/tachiyomi-id.manhwalistorg-v1.6.4.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "1031213229391436059",
-            "name": "IsekaiKomik",
-            "language": "id",
-            "homeUrl": "https://ch1.isekaikomik.site"
-          }
-        ]
-      },
-      {
         "name": "MG Komik",
         "packageName": "eu.kanade.tachiyomi.extension.id.mgkomik",
         "resources": {
@@ -9716,13 +9632,13 @@
         "name": "Soul Scans",
         "packageName": "eu.kanade.tachiyomi.extension.id.soulscans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-2/tachiyomi-id.soulscans-v1.6.6.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/8d597e1/tachiyomi-id.soulscans-v1.6.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/id/soulscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-2/tachiyomi-id.soulscans-v1.6.6.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/8d597e1/tachiyomi-id.soulscans-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -13226,13 +13142,13 @@
         "name": "Manga Kütüphanem",
         "packageName": "eu.kanade.tachiyomi.extension.tr.mangakutuphanem",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-3/tachiyomi-tr.mangakutuphanem-v1.6.0.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/7f91c9d/tachiyomi-tr.mangakutuphanem-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/tr/mangakutuphanem/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-3/tachiyomi-tr.mangakutuphanem-v1.6.0.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/7f91c9d/tachiyomi-tr.mangakutuphanem-v1.6.1.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106000",
-        "versionName": "1.6.0",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -13898,9 +13814,9 @@
         "name": "Mangarama",
         "packageName": "eu.kanade.tachiyomi.extension.uk.pureskill",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/bac637a/tachiyomi-uk.pureskill-v1.6.64.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/8d597e1/tachiyomi-uk.pureskill-v1.6.64.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/uk/mangarama/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/bac637a/tachiyomi-uk.pureskill-v1.6.64.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/8d597e1/tachiyomi-uk.pureskill-v1.6.64.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106064",
@@ -14576,13 +14492,13 @@
         "name": "Dumanwu",
         "packageName": "eu.kanade.tachiyomi.extension.zh.dumanwu",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-3/tachiyomi-zh.dumanwu-v1.6.1.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/9f70fab/tachiyomi-zh.dumanwu-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/dumanwu/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-3/tachiyomi-zh.dumanwu-v1.6.1.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/9f70fab/tachiyomi-zh.dumanwu-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -14813,13 +14729,13 @@
         "name": "Rumanhua",
         "packageName": "eu.kanade.tachiyomi.extension.zh.rumanhua",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-3/tachiyomi-zh.rumanhua-v1.6.1.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/9f70fab/tachiyomi-zh.rumanhua-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/rumanhua/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-3/tachiyomi-zh.rumanhua-v1.6.1.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/9f70fab/tachiyomi-zh.rumanhua-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
