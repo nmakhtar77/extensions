@@ -3109,13 +3109,13 @@
         "name": "MangaCloud",
         "packageName": "eu.kanade.tachiyomi.extension.ar.mangacloud",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-0/tachiyomi-ar.mangacloud-v1.6.2.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c5803ad/tachiyomi-ar.mangacloud-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangacloud/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-0/tachiyomi-ar.mangacloud-v1.6.2.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/c5803ad/tachiyomi-ar.mangacloud-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -4373,6 +4373,27 @@
         ]
       },
       {
+        "name": "DC Universe Infinite",
+        "packageName": "eu.kanade.tachiyomi.extension.en.dcuniverseinfinite",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c5803ad/tachiyomi-en.dcuniverseinfinite-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/dcuniverseinfinite/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/c5803ad/tachiyomi-en.dcuniverseinfinite-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3029240658650136439",
+            "name": "DC Universe Infinite",
+            "language": "en",
+            "homeUrl": "https://www.dcuniverseinfinite.com"
+          }
+        ]
+      },
+      {
         "name": "Death Toll Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.deathtollscans",
         "resources": {
@@ -5069,13 +5090,13 @@
         "name": "Ken Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.kenscans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-0/tachiyomi-en.kenscans-v1.6.39.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c5803ad/tachiyomi-en.kenscans-v1.6.40.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/kenscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-0/tachiyomi-en.kenscans-v1.6.39.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/c5803ad/tachiyomi-en.kenscans-v1.6.40.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106039",
-        "versionName": "1.6.39",
+        "versionCode": "106040",
+        "versionName": "1.6.40",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -5552,13 +5573,13 @@
         "name": "Mangamo",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangamo",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-1/tachiyomi-en.mangamo-v1.6.9.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c5803ad/tachiyomi-en.mangamo-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mangamo/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-1/tachiyomi-en.mangamo-v1.6.9.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/c5803ad/tachiyomi-en.mangamo-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -6728,13 +6749,13 @@
         "name": "Renascans",
         "packageName": "eu.kanade.tachiyomi.extension.en.renascans",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-1/tachiyomi-en.renascans-v1.6.30.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c5803ad/tachiyomi-en.renascans-v1.6.31.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/renascans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-1/tachiyomi-en.renascans-v1.6.30.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/c5803ad/tachiyomi-en.renascans-v1.6.31.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106030",
-        "versionName": "1.6.30",
+        "versionCode": "106031",
+        "versionName": "1.6.31",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -7763,13 +7784,13 @@
         "name": "Aquellos Que Traducen Scan",
         "packageName": "eu.kanade.tachiyomi.extension.es.aquellosquetraducen",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-1/tachiyomi-es.aquellosquetraducen-v1.6.0.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c5803ad/tachiyomi-es.aquellosquetraducen-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/es/aquellosquetraducen/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-1/tachiyomi-es.aquellosquetraducen-v1.6.0.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/c5803ad/tachiyomi-es.aquellosquetraducen-v1.6.1.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106000",
-        "versionName": "1.6.0",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -8708,13 +8729,13 @@
         "name": "Dassou Scan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.dassouscan",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-2/tachiyomi-fr.dassouscan-v1.6.2.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/c5803ad/tachiyomi-fr.dassouscan-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/fr/dassouscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-2/tachiyomi-fr.dassouscan-v1.6.2.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/c5803ad/tachiyomi-fr.dassouscan-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
