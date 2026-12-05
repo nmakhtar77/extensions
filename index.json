@@ -3557,20 +3557,20 @@
         "name": "Team X",
         "packageName": "eu.kanade.tachiyomi.extension.ar.teamx",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/3d10cf1/tachiyomi-ar.teamx-v1.6.36.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/4cdd894/tachiyomi-ar.teamx-v1.6.37.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/teamx/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/3d10cf1/tachiyomi-ar.teamx-v1.6.36.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/4cdd894/tachiyomi-ar.teamx-v1.6.37.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106036",
-        "versionName": "1.6.36",
+        "versionCode": "106037",
+        "versionName": "1.6.37",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "4110737012647435874",
             "name": "Team X",
             "language": "ar",
-            "homeUrl": "https://olympustaff.com"
+            "homeUrl": "https://fareeqx.com"
           }
         ]
       },
@@ -4124,13 +4124,13 @@
         "name": "Bun Manga",
         "packageName": "eu.kanade.tachiyomi.extension.en.bunmanga",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-en.bunmanga-v1.6.62.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/4cdd894/tachiyomi-en.bunmanga-v1.6.63.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/bunmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-en.bunmanga-v1.6.62.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/4cdd894/tachiyomi-en.bunmanga-v1.6.63.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106062",
-        "versionName": "1.6.62",
+        "versionCode": "106063",
+        "versionName": "1.6.63",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -9037,27 +9037,6 @@
             "name": "Scan VF",
             "language": "fr",
             "homeUrl": "https://www.scan-vf.net"
-          }
-        ]
-      },
-      {
-        "name": "Twatt",
-        "packageName": "eu.kanade.tachiyomi.extension.fr.twatt",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-2/tachiyomi-fr.twatt-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/fr/twatt/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-2/tachiyomi-fr.twatt-v1.6.2.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "5157242904926355900",
-            "name": "Twatt",
-            "language": "fr",
-            "homeUrl": "https://twatt.fr"
           }
         ]
       },
